@@ -234,7 +234,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // 7. WRITE-UPS SECTION OVERFLOW SCROLL (Scrolls when items > 3)
   // =========================================================================
   const writeupsList = document.querySelector('.writeups-list');
-  const MAX_VISIBLE_WRITEUPS = 3;
+  const MAX_VISIBLE_WRITEUPS = 2;
 
   function updateWriteupsScroll() {
     if (!writeupsList) return;
